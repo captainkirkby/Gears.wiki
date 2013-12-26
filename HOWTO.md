@@ -1,4 +1,6 @@
-# Update node.js
+# HOWTO
+
+## Update node.js
 
 Following [this blog post](http://davidwalsh.name/upgrade-nodejs), use:
 
