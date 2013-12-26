@@ -1,3 +1,3 @@
 Welcome to the Gears wiki!
 
-* [HOWTO] get stuff done
+* [HOWTO](HOWTO) get stuff done
