@@ -1,5 +1,9 @@
 # HOWTO
 
+## Install avr toolchain independent of Arduino
+
+Download and run [CrossPack installer](http://www.obdev.at/products/crosspack/download.html). I got version 20131216.
+
 ## Update node.js
 
 Following [this blog post](http://davidwalsh.name/upgrade-nodejs), use:
