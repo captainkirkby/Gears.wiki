@@ -5,4 +5,4 @@ Welcome to the Gears wiki!
 Useful MCU links:
 
 * [avr-gcc library reference](http://www.nongnu.org/avr-libc/user-manual/modules.html)
-* [arduino code](https://github.com/arduino/Arduino) on github
+* [arduino library code](https://github.com/arduino/Arduino/tree/master/hardware/arduino/cores/arduino) on github
