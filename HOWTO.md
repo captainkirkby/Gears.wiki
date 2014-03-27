@@ -2,7 +2,7 @@
 
 ## Connect the USBTiny programmer
 
-
+![](https://raw.githubusercontent.com/captainkirkby/Gears/Move_to_pure_avrgcc_mcu_code/images/usbtiny-setup.png)
 
 ## Install avr toolchain independent of Arduino
 
