@@ -1,5 +1,9 @@
 # HOWTO
 
+## Connect the USBTiny programmer
+
+
+
 ## Install avr toolchain independent of Arduino
 
 Download and run [CrossPack installer](http://www.obdev.at/products/crosspack/download.html). I got version 20131216.
