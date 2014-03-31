@@ -13,7 +13,11 @@ You should now be able to connect to the server at the following URLS:
 
 ## Connect the USBTiny programmer
 
-![](https://raw.githubusercontent.com/captainkirkby/Gears/Move_to_pure_avrgcc_mcu_code/images/usbtiny-setup.png)
+You can either power the board via the programmer (with no separate USB readout):
+![](https://raw.githubusercontent.com/captainkirkby/Gears/master/images/usbtiny-setup.png)
+
+or else power the board via the readout cable (remember to disconnect the jumper!):
+![](https://raw.githubusercontent.com/captainkirkby/Gears/master/images/usbtiny-dual.png)
 
 ## Install avr toolchain independent of Arduino
 
