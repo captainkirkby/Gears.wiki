@@ -21,7 +21,7 @@ Ungrounded sensor block: a little noise
 
 
 Finger pressing on sensor block: a lot of noise
-![Finger pressing on sensor block: a lot of noise](https://raw.githubusercontent.com/captainkirkby/Gears/master/images/pressOnSensorBlock.png)
+![Finger pressing on sensor block: a lot of noise](https://raw.githubusercontent.com/captainkirkby/Gears/master/images/pressOnUngroundedSensorBlock.png)
 
 
 Grounded sensor block: very little noise
