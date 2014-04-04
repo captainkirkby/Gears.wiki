@@ -3,15 +3,17 @@ There have been two noise sources we have encountered in the free running ADC re
 * Photodiode/LED not snugly fit into sensor block
 * Floating sensor block
 
+Below is the reading with the sensor block tied to the voltage source and very tight fits on the LED/photodiode housings.
+
+Undrilled sensor block with zero wiggle room and 5V sensor block
+![Undrilled sensor block with zero wiggle room and 5V sensor block](https://raw.githubusercontent.com/captainkirkby/Gears/master/images/undrilledSensorBlock.png)
+
 ### Wiggle room in sensor block
 
-1A. Undrilled sensor block with zero wiggle room
-![Undrilled sensor block with zero wiggle room](https://raw.githubusercontent.com/captainkirkby/Gears/master/images/undrilledSensorBlock.png)
-
-1B. Before: Diode pair not snugly fit into sensor block
+1A. Before: Diode pair not snugly fit into sensor block
 ![Diode pair not snugly fit into sensor block](https://raw.githubusercontent.com/captainkirkby/Gears/master/images/diodesNotSnug.png)
 
-1C. After: Diode pair snugly fit into sensor block
+1B. After: Diode pair snugly fit into sensor block
 ![Diode pair snugly fit into sensor block](https://raw.githubusercontent.com/captainkirkby/Gears/master/images/diodesSnug.png)
 
 ### Sensor block not grounded
