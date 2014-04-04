@@ -1,6 +1,7 @@
 Welcome to the Gears wiki!
 
 * [HOWTO](wiki/HOWTO) get stuff done
+* Possible [Noise](wiki/Noise-in-ADC-readings) sources
 
 Useful MCU links:
 
