@@ -118,9 +118,12 @@ _Note: configure usb port so we don't need sudo later_
 
 ### Install node dependencies
 
+_Note: delete everything in folder node_modules first, these are not necessarily safe to use_
+
 ```
 cd node
 npm install
+cd ..
 ```
 
 # Use TickTock tools
@@ -138,6 +141,7 @@ cd Gears
 cd mcu
 make
 sudo make flash
+cd ..
 ```
 
 ## Mongo Daemon
@@ -154,3 +158,7 @@ node server.js
 ```
 
 The webpage should now be accessible on port 3000 of the server.
+
+## Accessing webpage
+
+Accessing over Wi-Fi is slow.  To connect via ethernet, connect the two computers and reboot the system.
