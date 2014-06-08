@@ -85,6 +85,8 @@ Instructions [here](http://docs.mongodb.org/manual/tutorial/install-mongodb-on-u
 
 ### AVR Development Tools
 
+Install tools for interfacing with the microcontroller
+
 ```
 sudo apt-get update
 sudo apt-get install gcc build-essential
@@ -95,6 +97,8 @@ Instructions [here](http://stringofthoughts.wordpress.com/2009/11/06/setting-up-
 
 ### Git
 
+Install git software for downloading, building, and updating the metrology software
+
 ```
 sudo apt-get install git-core
 git config --global user.name "Dylan Kirkby"
@@ -102,3 +106,49 @@ git config --global user.email dylan.kirkby@gmail.com
 ```
 
 Instructions [here](https://www.digitalocean.com/community/articles/how-to-install-git-on-ubuntu-12-04).
+
+### Gears
+
+Clone Gears software onto TickTockServer
+
+```
+git clone https://github.com/captainkirkby/Gears
+```
+_Note: configure usb port so we don't need sudo later_
+
+### Install node dependencies
+
+```
+cd node
+npm install
+```
+
+# Use TickTock tools
+
+## Circuit Board
+
+Connect the board to the server.
+
+PICTURE HERE
+
+Upload the firmware to the board
+
+```
+cd Gears
+cd mcu
+make
+sudo make flash
+```
+
+## Mongo Daemon
+
+Confirm the mongod service is running
+
+`sudo service start mongod`
+
+## Node Server
+
+```
+cd node
+
+```
