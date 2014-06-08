@@ -33,3 +33,13 @@ _Note: plug the USB directly into the back panel of the server, not into a hub._
 18. Select 'yes' to install GRUB
 19. Select 'yes' to reboot the system. _Note: unplug the live USB to boot into freshly installed system_
 
+# Configure Server Software
+
+## Wired
+
+Bring the eth0 interface up to enable the ethernet
+
+`sudo ifconfig eth0 up`
+
+## Wireless
+
