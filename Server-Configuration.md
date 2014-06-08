@@ -150,5 +150,7 @@ Confirm the mongod service is running
 
 ```
 cd node
-
+node server.js
 ```
+
+The webpage should now be accessible on port 3000 of the server.
