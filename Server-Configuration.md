@@ -59,7 +59,7 @@ sudo apt-get install openssh-server
 sudo /etc/init.d/ssh restart
 ```
 
-Instructions [here](https://help.ubuntu.com/10.04/serverguide/openssh-server.html)
+Instructions [here](https://help.ubuntu.com/10.04/serverguide/openssh-server.html).
 
 ### Node.JS
 
@@ -70,7 +70,7 @@ sudo apt-get update
 sudo apt-get install nodejs
 ```
 
-Instructions [here](https://rtcamp.com/tutorials/nodejs/node-js-npm-install-ubuntu/)
+Instructions [here](https://rtcamp.com/tutorials/nodejs/node-js-npm-install-ubuntu/).
 
 ### MongoDB
 
@@ -81,15 +81,7 @@ sudo apt-get update
 sudo apt-get install mongodb-org
 ```
 
-
-Configuration
-
-```
-dbpath=/EBS/Work/mongodb/data/db/
-
-logpath=/EBS/Work/mongodb/mongodb.log
-logappend=true
-```
+Instructions [here](http://docs.mongodb.org/manual/tutorial/install-mongodb-on-ubuntu/).
 
 ### AVR Development Tools
 
@@ -98,3 +90,5 @@ sudo apt-get update
 sudo apt-get install gcc build-essential
 sudo apt-get install gcc-avr gdb-avr binutils-avr avr-libc avrdude
 ```
+
+Instructions [here](http://stringofthoughts.wordpress.com/2009/11/06/setting-up-avr-development-environment-in-ubuntu/).
