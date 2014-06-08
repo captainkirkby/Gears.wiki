@@ -1,4 +1,4 @@
-# Fiducial Marker
+## Fiducial Marker Transverse Sizes
 
 Total: 29.99mm 
 
@@ -9,6 +9,6 @@ Outside: 5.02
 First gap: 4.92
 Second gap: 4.92 
 
-# Nominal Pendulum Length
+## Nominal Distance from pendulum pivot to measurement
 
 3' 7 5/8" = 1108mm
