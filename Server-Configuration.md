@@ -11,7 +11,7 @@ Boot up with the live USB in the server.
 _Note: plug the USB directly into the back panel of the server, not into a hub._
 
 1. Select Language (English)
-2. Select Region (US)
+2. Select Region (US) & Select Keyboard (US)
 3. Answer 'no' to a prompt about missing firmware file 'rt73.bin'
 4. Select network interface eth0 (Wired Ethernet)
 5. Set hostname to 'TickTockServer'
@@ -33,6 +33,8 @@ _Note: plug the USB directly into the back panel of the server, not into a hub._
 18. Select 'yes' to install GRUB
 19. Select 'yes' to reboot the system. _Note: unplug the live USB to boot into freshly installed system_
 
+_Note: install rt73.bin?_
+
 # Configure Server Software
 
 ## Wired
@@ -43,3 +45,4 @@ Bring the eth0 interface up to enable the ethernet
 
 ## Wireless
 
+Install rt73.bin from USB drive
