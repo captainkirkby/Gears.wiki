@@ -50,4 +50,51 @@ iface eth0 inet dhcp`
 
 ## Wireless
 
-Install rt73.bin from USB drive
+## Install Required Packages
+
+### OpenSSH
+
+```
+sudo apt-get install openssh-server
+sudo /etc/init.d/ssh restart
+```
+
+Instructions [here](https://help.ubuntu.com/10.04/serverguide/openssh-server.html)
+
+### Node.JS
+
+```
+sudo apt-get install python-software-properties
+sudo apt-add-repository ppa:chris-lea/node.js
+sudo apt-get update
+sudo apt-get install nodejs
+```
+
+Instructions [here](https://rtcamp.com/tutorials/nodejs/node-js-npm-install-ubuntu/)
+
+### MongoDB
+
+```
+sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 7F0CEB10
+echo 'deb http://downloads-distro.mongodb.org/repo/ubuntu-upstart dist 10gen' | sudo tee /etc/apt/sources.list.d/mongodb.list
+sudo apt-get update
+sudo apt-get install mongodb-org
+```
+
+
+Configuration
+
+```
+dbpath=/EBS/Work/mongodb/data/db/
+
+logpath=/EBS/Work/mongodb/mongodb.log
+logappend=true
+```
+
+### AVR Development Tools
+
+```
+sudo apt-get update
+sudo apt-get install gcc build-essential
+sudo apt-get install gcc-avr gdb-avr binutils-avr avr-libc avrdude
+```
