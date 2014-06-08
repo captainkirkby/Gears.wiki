@@ -92,3 +92,13 @@ sudo apt-get install gcc-avr gdb-avr binutils-avr avr-libc avrdude
 ```
 
 Instructions [here](http://stringofthoughts.wordpress.com/2009/11/06/setting-up-avr-development-environment-in-ubuntu/).
+
+### Git
+
+```
+sudo apt-get install git-core
+git config --global user.name "Dylan Kirkby"
+git config --global user.email dylan.kirkby@gmail.com
+```
+
+Instructions [here](https://www.digitalocean.com/community/articles/how-to-install-git-on-ubuntu-12-04).
