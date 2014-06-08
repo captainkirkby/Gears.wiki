@@ -1,7 +1,7 @@
 Welcome to the Gears wiki!
 
 * [HOWTO](wiki/HOWTO) get stuff done
-* Server Configuration [step-by-step](wiki/Server-Configuration)
+* [Step-by-step](wiki/Server-Configuration) server configuration instructions
 * Possible [Noise](wiki/Noise-in-ADC-readings) sources
 
 Useful MCU links:
