@@ -43,6 +43,11 @@ Bring the eth0 interface up to enable the ethernet
 
 `sudo ifconfig eth0 up`
 
+Add the following lines to /etc/network/interfaces
+
+`auto eth0
+iface eth0 inet dhcp`
+
 ## Wireless
 
 Install rt73.bin from USB drive
