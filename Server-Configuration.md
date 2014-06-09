@@ -126,6 +126,19 @@ npm install
 cd ..
 ```
 
+### Install python dependencies
+
+NumPY, iminuit, matplotlib
+```
+sudo apt-get install python-numpy python-matplotlib python-dev
+wget http://pypi.python.org/packages/source/i/iminuit/iminuit-1.1.1.tar.gz
+tar -zxvf iminuit-1.1.1.tar.gz
+rm iminuit-1.1.1.tar.gz
+cd iminuit-1.1.1
+python setup.py install
+cd ..
+```
+
 # Use TickTock tools
 
 ## Circuit Board
