@@ -135,7 +135,7 @@ wget http://pypi.python.org/packages/source/i/iminuit/iminuit-1.1.1.tar.gz
 tar -zxvf iminuit-1.1.1.tar.gz
 rm iminuit-1.1.1.tar.gz
 cd iminuit-1.1.1
-python setup.py install
+sudo python setup.py install
 cd ..
 ```
 
