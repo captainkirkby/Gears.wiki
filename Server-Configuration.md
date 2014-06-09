@@ -161,4 +161,4 @@ The webpage should now be accessible on port 3000 of the server.
 
 ## Accessing webpage
 
-Accessing over Wi-Fi is slow.  To connect via ethernet, connect the two computers and reboot the system.
+Accessing over Wi-Fi is slow.  To connect via ethernet, connect the server a computer with internet sharing enabled and reboot the system.
