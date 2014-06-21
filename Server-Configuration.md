@@ -162,7 +162,6 @@ PICTURE HERE
 Upload the firmware to the board
 
 ```
-cd Gears
 cd mcu
 make
 sudo make flash
