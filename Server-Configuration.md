@@ -37,14 +37,14 @@ _Note: install rt73.bin?_
 
 ## Wired
 
-Bring the eth0 interface up to enable the ethernet
+Bring the em1 interface up to enable the ethernet
 
-`sudo ifconfig eth0 up`
+`sudo ifconfig em1 up`
 
 Add the following lines to /etc/network/interfaces
 
-`auto eth0
-iface eth0 inet dhcp`
+`auto em1
+iface em1 inet dhcp`
 
 ## Install Wireless Client
 
@@ -57,6 +57,10 @@ sudo reboot
 ## Wireless
 
 Use `sudo wicd-curses` to connect to wireless
+
+* Scan for wireless access points
+* Enter WPA password
+* Join the wireless network
 
 
 ## Install Required Packages
