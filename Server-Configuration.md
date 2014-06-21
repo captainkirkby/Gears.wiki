@@ -178,8 +178,10 @@ Confirm the mongod service is running
 
 ```
 cd node
-node server.js
+sudo node server.js
 ```
+
+_Note: need to run node right now as root because of usb port access restrictions.  Unfortunately this means any files created by node by default belong to root, which can be annoying._
 
 The webpage should now be accessible on port 3000 of the server.
 
