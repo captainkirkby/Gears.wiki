@@ -46,7 +46,18 @@ Add the following lines to /etc/network/interfaces
 `auto eth0
 iface eth0 inet dhcp`
 
+## Install Wireless Client
+
+```
+sudo apt-get update
+sudo apt-get install wicd-curses
+sudo reboot
+```
+
 ## Wireless
+
+Use `sudo wicd-curses` to connect to wireless
+
 
 ## Install Required Packages
 
@@ -54,7 +65,6 @@ iface eth0 inet dhcp`
 ### NTP
 
 ```
-sudo apt-get update
 sudo apt-get install ntp
 ```
 
