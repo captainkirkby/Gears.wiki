@@ -50,6 +50,14 @@ iface eth0 inet dhcp`
 
 ## Install Required Packages
 
+
+### NTP
+
+```
+sudo apt-get update
+sudo apt-get install ntp
+```
+
 ### Node.JS
 
 ```
