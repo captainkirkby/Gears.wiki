@@ -1,6 +1,6 @@
 # Create Live USB
 
-Download the (~500MB) image for Ubuntu Server 12.04 [here](http://releases.ubuntu.com/14.04/ubuntu-14.04-server-amd64.iso).
+Download the (~500MB) image for Ubuntu Server 14.04 [here](http://releases.ubuntu.com/14.04/ubuntu-14.04-server-amd64.iso).
 
 Following these [directions](https://help.ubuntu.com/community/How%20to%20install%20Ubuntu%20on%20MacBook%20using%20USB%20Stick) make a bootable live USB.
 
