@@ -11,24 +11,22 @@ Boot up with the live USB in the server.
 _Note: plug the USB directly into the back panel of the server, not into a hub._
 
 1. Select Language (English)
-2. Select Region (US) & Select Keyboard (US)
-3. Answer 'no' to a prompt about missing firmware file 'rt73.bin'
-4. Select network interface eth0 (Wired Ethernet)
+2. Select Region (US)
+3. Select Keyboard (US)
+4. Select network interface em1 (Wired Ethernet) (Do Not configure network at this time?)
 5. Set hostname to 'TickTockServer'
 6. Create user (enter user information)
     * Username: 'dylan'
     * Password: 'ticktock'
 7. Select do not encrypt home directory.
-8. Set timezone (PST).
-9. Continue past prompt 'Your installation medium is ...'
+8. Set timezone (PT).
 10. Select Partition 'Guided - use entire disk and set up LVM'
-11. Choose the internal 8.3 GB ATA InnoDisk Corp. drive to partition
+11. Choose the internal 250.1 GB ATA WDC drive to partition
 12. Select 'yes' to configure the LVM
 13. Specify 'max' size to partition
-14. Continue past prompt 'Your installation medium is ...' again
 15. Select 'yes' to write the changes to the disk (~10m wait)
 16. Choose no automatic updates (change later?)
-17. Select and install the following programs (~5m wait)
+17. Select (with the spacebar) and install the following programs (~5m wait)
     * OpenSSH
 18. Select 'yes' to install GRUB
 19. Select 'yes' to reboot the system. _Note: unplug the live USB to boot into freshly installed system_
@@ -51,15 +49,6 @@ iface eth0 inet dhcp`
 ## Wireless
 
 ## Install Required Packages
-
-### OpenSSH
-
-```
-sudo apt-get install openssh-server
-sudo /etc/init.d/ssh restart
-```
-
-Instructions [here](https://help.ubuntu.com/10.04/serverguide/openssh-server.html).
 
 ### Node.JS
 
