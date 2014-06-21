@@ -172,7 +172,7 @@ cd ..
 
 Confirm the mongod service is running
 
-`sudo service start mongod`
+`sudo service mongod start`
 
 ## Node Server
 
