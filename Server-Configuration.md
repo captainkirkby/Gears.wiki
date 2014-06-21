@@ -124,6 +124,7 @@ Clone Gears software onto TickTockServer
 
 ```
 git clone https://github.com/captainkirkby/Gears
+cd Gears
 ```
 _Note: configure usb port so we don't need sudo later_
 
