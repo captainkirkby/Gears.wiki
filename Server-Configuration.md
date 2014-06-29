@@ -171,7 +171,7 @@ Upload the firmware to the board
 ```
 cd mcu
 make
-sudo make flash
+make flash
 cd ..
 ```
 
@@ -185,7 +185,7 @@ Confirm the mongod service is running
 
 ```
 cd node
-sudo node server.js
+node server.js
 ```
 
 _Note: need to run node right now as root because of usb port access restrictions.  Unfortunately this means any files created by node by default belong to root, which can be annoying._
