@@ -153,6 +153,13 @@ cd ..
 
 # Use TickTock tools
 
+Run this command so we don't need sudo to access files in /dev
+
+````
+sudo adduser dylan dialout
+sudo reboot
+```
+
 ## Circuit Board
 
 Connect the board to the server.
