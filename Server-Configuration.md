@@ -140,15 +140,16 @@ cd ..
 
 ### Install python dependencies
 
-NumPY, iminuit, matplotlib
+NumPY, SciPy, iminuit, matplotlib
 ```
-sudo apt-get install python-numpy python-matplotlib python-dev
+sudo apt-get install python-numpy python-scipy python-matplotlib python-dev
 wget http://pypi.python.org/packages/source/i/iminuit/iminuit-1.1.1.tar.gz
 tar -zxvf iminuit-1.1.1.tar.gz
 rm iminuit-1.1.1.tar.gz
 cd iminuit-1.1.1
 sudo python setup.py install
 cd ..
+
 ```
 
 # Use TickTock tools
