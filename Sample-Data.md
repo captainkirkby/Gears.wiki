@@ -1,6 +1,6 @@
 # Sample Data
 
-## Description
+## Data Format Description
 
 The 'medium rare' sample data contains the following columns:
 
