@@ -2,7 +2,7 @@
 
 ## Data Format Description
 
-The 'medium rare' sample data contains the following columns:
+"Medium rare" sample data contains the following columns:
 
 | Name | Units | Description |
 |------|-------|-------------|
