@@ -149,6 +149,7 @@ rm iminuit-1.1.1.tar.gz
 cd iminuit-1.1.1
 sudo python setup.py install
 cd ..
+sudo rm -rf iminuit-1.1.1
 
 ```
 
