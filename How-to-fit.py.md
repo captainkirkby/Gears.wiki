@@ -1,0 +1,12 @@
+Before running fit.py make sure you have all the proper modules installed!  See the Server Configuration wiki page for more info.
+
+Using Physical Model:
+./fit.py --replay filename.dat --show-plots --physical
+
+Using Template:
+./fit.py --replay filename.dat --show-plots --load-template template.dat
+
+Creating Template:
+./fit.py --replay filename.dat --save-template template.dat
+
+If some of the data is bad or the file is very large, you can pass in the option  --max-frames and specify a number of frames to use.
