@@ -134,7 +134,7 @@ _Note: delete everything in folder node_modules first, these are not necessarily
 
 ```
 cd node
-npm install
+sudo npm install
 cd ..
 ```
 
