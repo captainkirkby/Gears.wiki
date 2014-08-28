@@ -1,20 +1,26 @@
 # Master List of Issues
 _August 28, 2014_
 
+## Infrastructure
+* Domain name for internet access to server
+* Start logger and server automatically on server boot
+* Automated procedure for software and firmware updates
+* Protected remote access to server command line (VPN?)
+
 ## Hardware
-* Regulate the 5V supply to board
-* Order a new silkscreened printed circuit board
-* Machine the new wider fingers
-* Machine a height-adjustable, insulated sensor block (to get a reproducible IR level)
+* Fabricate the new wider fingers
+* Design and fabricate positionable and insulated sensor block
+* Address custom circuit issues [listed here](https://github.com/dkirkby/ticktock/wiki/Punchlist)
+* Update PCB design and order new PCBs and components
+* Fabricate and test new PCBs
 
 ## Microcontroller Software
 * Enlarge buffer to hold wider fingers
-* Implement RS232 GPS communications to get GPS timestamping and GPS health monitoring
-* Use 1PPS to sync to GPS time
+* Implement RS232 GPSDO communications to get initial GPS timestamp and monitor GPS health
+* Use GPSDO 1PPS to sync ADC clock to GPS time
 
 ## Node
 * Separate Data Logger and Web Server
-* Start logger and server automatically on boot
 
     ### Data Logger
     * Fix potential averaging problem
@@ -23,9 +29,8 @@ _August 28, 2014_
     ### Web Server
     * Zoom, Pan through data
     * Include analysis tools alongside data browsing
-    * Add an page that allows the user to do a software update
     * Fix --no-serial hanging problem
-    * Retemplate data during runs when needed
+    * Retemplate data automatically during runs when needed
 
 ## Analysis
 * Document self heating
@@ -33,5 +38,5 @@ _August 28, 2014_
 * Make retemplating more flexible
 * Integrate linear regression with web server
 * Fit for acceleration and effective length
-* Compare findings with Trinity Clock model prediction
+* Compare observed environmental variations with physical model predictions
 
