@@ -10,7 +10,7 @@ git checkout master
 git fetch
 git pull
 ```
-* Create a local branch (starting from master) with the same name as the issue reference number, e.g.
+* Create a local branch (starting from master) with the same name as the issue reference number and push the new branch to github, e.g.
 ```
 git checkout -b '#6'
 git push -u origin '#6'
