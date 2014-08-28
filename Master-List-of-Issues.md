@@ -7,18 +7,15 @@ _August 28, 2014_
 * Machine the new wider fingers
 * Machine a height-adjustable, insulated sensor block (to get a reproducible IR level)
 
-***
-
 ## Microcontroller Software
 * Enlarge buffer to hold wider fingers
 * Implement RS232 GPS communications to get GPS timestamping and GPS health monitoring
 * Use 1PPS to sync to GPS time
 
-***
-
 ## Node
 * Separate Data Logger and Web Server
 * Start logger and server automatically on boot
+
 ### Data Logger
 * Fix potential averaging problem
 * Accept acceleration and effective length from fit
@@ -29,8 +26,6 @@ _August 28, 2014_
 * Add an page that allows the user to do a software update
 * Fix --no-serial hanging problem
 * Retemplate data during runs when needed
-
-***
 
 ## Analysis
 * Document self heating
