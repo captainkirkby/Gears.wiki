@@ -30,13 +30,17 @@ git push
 git branch -d '#6'
 ```
 
-* If you need to run local tests on someone else's issue branch, use:
+* If you need to run local tests on someone else's issue branch, first make sure you have the latest `master`:
 ```
 git fetch
+git checkout master
+git pull
+```
+Next, checkout the issue branch and merge in any changes to `master` since the issue branch was created:
+```
 git checkout -t 'origin/#6'
 git merge master
 ```
-The final merge is to ensure that changes to `master` since `#6` was branched are included.
 
 * If the pull request cannot be automatically merged, you will need to merge into master manually on a local checkout (using the above commands) and then push the updated master back to github:
 ```
