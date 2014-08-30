@@ -34,7 +34,9 @@ git branch -d '#6'
 ```
 git fetch
 git checkout -t 'origin/#6'
+git merge master
 ```
+The final merge is to ensure that changes to `master` since `#6` was branched are included.
 
 * If the pull request cannot be automatically merged, you will need to merge into master manually on a local checkout (using the above commands) and then push the updated master back to github:
 ```
