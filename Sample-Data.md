@@ -42,4 +42,4 @@ The table below summarizes the analysis results (1 us = 0.000001 sec, 1 mdeg = 0
 | Parameter | Train Errors | Air Density | Vapor Pressure | Residuals | Noise RMS |
 |-----------|--------------|-------------|----------------|-----------|-----------|
 | Period    | (-1335,+669) us | +4.090 us/(g/m^3) | +0.563 us/Pa | +8.876 us/°C | 5.7 us |
-| Amplitude | (-240,+212) mdeg | +3.668 mdeg/(g/m^3^) | +1.631 mdeg/Pa | -38.967 mdeg/°C | 1.4 mdeg |
+| Amplitude | (-240,+212) mdeg | +3.668 mdeg/(g/m<sup>3</sup>) | +1.631 mdeg/Pa | -38.967 mdeg/°C | 1.4 mdeg |
