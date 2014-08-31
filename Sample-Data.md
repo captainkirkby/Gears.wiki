@@ -45,3 +45,5 @@ The table below summarizes the analysis results (1 us = 0.000001 sec, 1 mdeg = 0
 | Amplitude | (-240,+212) mdeg | +3.668 mdeg/(g/m<sup>3</sup>) | +1.631 mdeg/Pa | -38.967 mdeg/°C | 1.4 mdeg |
 
 The plots below shows the corresponding fit model components. The upper two plots show one hour of gear train errors (which are actually periodic over 12 hours, not just one hour) for the period and amplitude variations, respectively. The lower two plots show the best-fit environmental variations corresponding to the linear coefficients given in the table above, as well as the residual component. Random noise has been filtered from these plots.
+
+![](https://github.com/captainkirkby/Gears/blob/master/learn/sampleDataCooked.png)
