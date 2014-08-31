@@ -36,6 +36,9 @@ The quantities above are obtained by first calculating a set of derived environm
  * Gear train errors with a 12-hour period,
  * Environmental variations that are linear in the variations of the corresponding environmental parameter, and
  * Residuals that do not have a 12-hour period and do correlate linearly with environmental parameter variations.
-The plot below summarizes...
 
-fitting the amplitude and medium-rare 
+The table below summarizes the analysis results (1 mdeg = 0.001 deg):
+| Parameter | Train Errors | Air Density | Vapor Pressure | Residuals | Noise RMS |
+|-----------|--------------|-------------|----------------|-----------|-----------|
+| Period    | (-1335,+669) us | +4.090 us/(g/m^3) | +0.563 us/Pa | +8.876 us/°C | 5.7 us |
+| Amplitude | (-0.240,+0.212) deg | +3.668 mdeg/(g/m^3) | +1.631 mdeg/Pa | -38.967 mdeg/°C | 1.4 mdeg |
