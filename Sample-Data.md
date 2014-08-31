@@ -1,6 +1,6 @@
 # Sample Data
 
-## Data Format Description
+## Medium Rare Format
 
 "Medium rare" sample data contains the following columns:
 
@@ -14,3 +14,11 @@
 | refinedPeriod | secs | Improved offline fit to the period (should normally use this instead of crudePeriod) |
 | angle | deg | Maximum swing from dead center corresponding to offline fit of pendulum velocity |
 | timestamp |  | UTC time when data was recorded in the database in ISO format, e.g. 2014-07-10T22:07:58.100Z |
+
+## Cooked Format
+
+The cooked format is the output from analyzing the medium rare data and contains the following columns:
+
+| Name | Units | Description |
+|------|-------|-------------|
+| 
