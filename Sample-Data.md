@@ -21,4 +21,21 @@ The cooked format is the output from analyzing the medium rare data and contains
 
 | Name | Units | Description |
 |------|-------|-------------|
-| 
+| index |  | Sample index, starting from zero. Samples occur every second. |
+| airDensity | g/km^3 | Air density variation about the mean (~1000 g/km^3) |
+| vaporPressure | Pa | Water vapor pressure variation about the mean (~1200 Pa) |
+| temperature | °C | Pendulum temperature variation about the mean (~25°C) |
+| period | us | Variation in pendulum period about the mean (~2 sec) |
+| periodTrainError | us | Train error in pendulum period, with 12-hour period |
+| periodResidual | us | Period variation not due to train errors or environmental variations |
+| amplitude | deg | Variation in pendulum amplitude about the mean (~9.8 deg) |
+| periodTrainError | deg | Train error in pendulum amplitude, with 12-hour period |
+| periodResidual | deg | Amplitude variation not due to train errors or environmental variations |
+
+The quantities above are obtained by first calculating a set of derived environmental parameters (airDensity, vaporPressure, temperature) and then fitting the variations in pendulum period and amplitude to the sum of:
+ * Gear train errors with a 12-hour period,
+ * Environmental variations that are linear in the variations of the corresponding environmental parameter, and
+ * Residuals that do not have a 12-hour period and do correlate linearly with environmental parameter variations.
+The plot below summarizes...
+
+fitting the amplitude and medium-rare 
