@@ -38,6 +38,7 @@ The quantities above are obtained by first calculating a set of derived environm
  * Residuals that do not have a 12-hour period and do correlate linearly with environmental parameter variations.
 
 The table below summarizes the analysis results (1 mdeg = 0.001 deg):
+
 | Parameter | Train Errors | Air Density | Vapor Pressure | Residuals | Noise RMS |
 |-----------|--------------|-------------|----------------|-----------|-----------|
 | Period    | (-1335,+669) us | +4.090 us/(g/m^3) | +0.563 us/Pa | +8.876 us/°C | 5.7 us |
