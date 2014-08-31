@@ -22,7 +22,7 @@ The cooked format is the output from analyzing the medium rare data and contains
 | Name | Units | Description |
 |------|-------|-------------|
 | index |  | Sample index, starting from zero. Samples occur every second. |
-| airDensity | g/km^3 | Air density variation about the mean (~1170 g/km^3) |
+| airDensity | g/km^3 | Air density variation about the mean (~1170 g/m<sup>3</sup>) |
 | vaporPressure | Pa | Water vapor pressure variation about the mean (~1200 Pa) |
 | temperature | °C | Pendulum temperature variation about the mean (~25°C) |
 | period | us | Variation in pendulum period about the mean (~2 sec) |
@@ -41,5 +41,7 @@ The table below summarizes the analysis results (1 us = 0.000001 sec, 1 mdeg = 0
 
 | Parameter | Train Errors | Air Density | Vapor Pressure | Residuals | Noise RMS |
 |-----------|--------------|-------------|----------------|-----------|-----------|
-| Period    | (-1335,+669) us | +4.090 us/(g/m^3) | +0.563 us/Pa | +8.876 us/°C | 5.7 us |
+| Period    | (-1335,+669) us | +4.090 us/(g/m<sup>3</sup>) | +0.563 us/Pa | +8.876 us/°C | 5.7 us |
 | Amplitude | (-240,+212) mdeg | +3.668 mdeg/(g/m<sup>3</sup>) | +1.631 mdeg/Pa | -38.967 mdeg/°C | 1.4 mdeg |
+
+The plots below shows the corresponding fit model components. The upper two plots show one hour of gear train errors (which are actually periodic over 12 hours, not just one hour) for the period and amplitude variations, respectively. The lower two plots show the best-fit environmental variations corresponding to the linear coefficients given in the table above, as well as the residual component. Random noise has been filtered from these plots.
