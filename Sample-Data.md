@@ -40,6 +40,7 @@ The quantities above are obtained by first calculating a set of derived environm
 The table below summarizes the derived environmental parameters we use for this analysis. The reason for choosing these parameters rather than the measured atmospheric pressure and relative humidity is that they should be more directly related to the physical influences on the pendulum.
 
 | Derived Parameter | Units | Derived From... | Physical Effects |
+|-------------------|-------|-----------------|------------------|
 | vaporPressure    | Pa    | pressure, blockTemperature | Hygroscopic expansion |
 | airDensity       | g/m<sup>3</sup> | pressure, vaporPressure, blockTemperature | Buoyancy, aerodynamic drag, effective entrained mass |
 | temperature      | °C | blockTemperature | Thermal expansion |
