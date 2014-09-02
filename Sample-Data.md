@@ -32,10 +32,17 @@ The cooked format is the output from analyzing the medium rare data and contains
 | periodTrainError | deg | Train error in pendulum amplitude, with 12-hour period |
 | periodResidual | deg | Amplitude variation not due to train errors or environmental variations |
 
-The quantities above are obtained by first calculating a set of derived environmental parameters (airDensity, vaporPressure, temperature) and then fitting the variations in pendulum period and amplitude to the sum of:
+The quantities above are obtained by first calculating a set of derived environmental parameters (see the table below) and then fitting the variations in pendulum period and amplitude to the sum of:
  * Gear train errors with a 12-hour period,
  * Environmental variations that are linear in the variations of the corresponding environmental parameter, and
  * Residuals that do not have a 12-hour period and do correlate linearly with environmental parameter variations.
+
+The table below summarizes the derived environmental parameters we use for this analysis. The reason for choosing these parameters rather than the measured atmospheric pressure and relative humidity is that they should be more directly related to the physical influences on the pendulum.
+
+| Derived Parameter | Units | Derived From... | Physical Effects |
+| vaporPressure    | Pa    | pressure, blockTemperature | Hygroscopic expansion |
+| airDensity       | g/m<sup>3</sup> | pressure, vaporPressure, blockTemperature | Buoyancy, aerodynamic drag, effective entrained mass |
+| temperature      | °C | blockTemperature | Thermal expansion |
 
 The table below summarizes the analysis results (1 us = 0.000001 sec, 1 mdeg = 0.001 deg):
 
