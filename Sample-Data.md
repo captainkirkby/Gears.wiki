@@ -37,7 +37,7 @@ The quantities above are obtained by first calculating a set of derived environm
  * Environmental variations that are linear in the variations of the corresponding environmental parameter, and
  * Residuals that do not have a 12-hour period and do correlate linearly with environmental parameter variations.
 
-The table below summarizes the derived environmental parameters we use for this analysis. The reason for choosing these parameters rather than the measured atmospheric pressure and relative humidity is that they should be more directly related to the physical influences on the pendulum.
+The table below summarizes the derived environmental parameters we use for this analysis. The reason for choosing these parameters rather than the measured atmospheric pressure and relative humidity is that they should be more directly related to the physical influences on the pendulum. The measured quantities are smoothed with a 55-sec running average before they are used to calculate the derived quantities.
 
 | Derived Parameter | Units | Derived From... | Physical Effects |
 |-------------------|-------|-----------------|------------------|
