@@ -13,7 +13,7 @@ Development:
 
 Results:
 
-* Possible [Noise](wiki/Noise-in-ADC-readings) sources
+* Possible [noise](wiki/Noise-in-ADC-readings) sources
 * GPS [measurement results](wiki/GPS-Measurements)
 * Sample data [analysis](wiki/Sample-Data)
 
