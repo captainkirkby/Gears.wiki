@@ -1,6 +1,6 @@
 Right now the server and the logger are being run as separate background processes managed by upstart.  These processes are started on boot and they run in the background, putting their log data in a file.
 
-In order to make the upstart jobs, I created two config files in /etc/init/ called ticktockserver.conf and ticktocklogger.conf.
+In order to make the upstart jobs, I created two config files in /etc/init/ called ticktockserver.conf and ticktocklogger.conf based on the instructions [here](http://upstart.ubuntu.com/getting-started.html)
 
 ###ticktockserver.conf
 ```
