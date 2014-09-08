@@ -16,7 +16,7 @@ _August 28, 2014_
 
 ## Microcontroller Software
 * Enlarge buffer to hold wider fingers
-* Implement RS232 GPSDO communications to get timestamp health (closed in [#10](/issues/10))
+* Implement RS232 GPSDO communications to get timestamp health (closed in [#10](../issues/10))
 * Use GPSDO 1PPS to sync ADC clock to GPS time (closed in #10 )
 
 ## Node
