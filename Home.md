@@ -8,7 +8,7 @@ Welcome to the Gears wiki!
 
 ###Development:
 
-* [Git Workflow](wiki/GIT-Workflow)
+* [Git Workflow](wiki/GIT-Workflow) we are using
 * All the [issues](wiki/Master-List-of-Issues) we know about
 
 ###Results:
