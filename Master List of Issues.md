@@ -17,7 +17,7 @@ _August 28, 2014_
 ## Microcontroller Software
 * Enlarge buffer to hold wider fingers
 * Implement RS232 GPSDO communications to get timestamp health (closed in [#10](../issues/10))
-* Use GPSDO 1PPS to sync ADC clock to GPS time (closed in #10 )
+* Use GPSDO 1PPS to sync ADC clock to GPS time (closed in [#10](../issues/10))
 
 ## Node
 * Separate Data Logger and Web Server (testing)
@@ -39,4 +39,3 @@ _August 28, 2014_
 * Integrate linear regression with web server
 * Fit for acceleration and effective length
 * Compare observed environmental variations with physical model predictions
-
