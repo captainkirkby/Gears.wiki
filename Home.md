@@ -1,23 +1,23 @@
 Welcome to the Gears wiki!
 
-Documentation:
+###Documentation:
 
 * [HOWTO](wiki/HOWTO) get stuff done
 * [Step-by-step](wiki/Server-Configuration) server configuration instructions
 * How to use [fit.py](wiki/How-to-fit.py)
 
-Development:
+###Development:
 
 * [Git Workflow](wiki/GIT-Workflow)
 * All the [issues](wiki/Master-List-of-Issues) we know about
 
-Results:
+###Results:
 
 * Possible [noise](wiki/Noise-in-ADC-readings) sources
 * GPS [measurement results](wiki/GPS-Measurements)
 * Sample data [analysis](wiki/Sample-Data)
 
-Useful MCU links:
+###Useful MCU links:
 
 * [avr-gcc library reference](http://www.nongnu.org/avr-libc/user-manual/modules.html)
 * [arduino library code](https://github.com/arduino/Arduino/tree/master/hardware/arduino/cores/arduino) on github
