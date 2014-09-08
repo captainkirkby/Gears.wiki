@@ -1,8 +1,21 @@
 Welcome to the Gears wiki!
 
+Documentation:
+
 * [HOWTO](wiki/HOWTO) get stuff done
 * [Step-by-step](wiki/Server-Configuration) server configuration instructions
+* How to use [fit.py](wiki/How-to-fit.py)
+
+Development:
+
+* [Git Workflow](wiki/GIT-Workflow)
+* All the [issues](wiki/Master-List-of-Issues) we know about
+
+Results:
+
 * Possible [Noise](wiki/Noise-in-ADC-readings) sources
+* GPS [measurement results](wiki/GPS-Measurements)
+* Sample data [analysis](wiki/Sample-Data)
 
 Useful MCU links:
 
