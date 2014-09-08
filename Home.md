@@ -3,7 +3,7 @@ Welcome to the Gears wiki!
 ###Documentation:
 
 * [HOWTO](wiki/HOWTO) get stuff done
-* [Step-by-step](wiki/Server-Configuration) server configuration instructions
+* Step-by-step server [configuration instructions](wiki/Server-Configuration)
 * How to use [fit.py](wiki/How-to-fit.py)
 
 ###Development:
