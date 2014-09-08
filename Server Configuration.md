@@ -146,6 +146,7 @@ cd ..
 NumPY, SciPy, iminuit, matplotlib, pymongo
 ```
 sudo apt-get install python-numpy python-scipy python-matplotlib python-dev
+
 wget http://pypi.python.org/packages/source/i/iminuit/iminuit-1.1.1.tar.gz
 tar -zxvf iminuit-1.1.1.tar.gz
 rm iminuit-1.1.1.tar.gz
@@ -153,6 +154,7 @@ cd iminuit-1.1.1
 sudo python setup.py install
 cd ..
 sudo rm -rf iminuit-1.1.1
+
 git clone git://github.com/mongodb/mongo-python-driver.git pymongo
 cd pymongo/
 python setup.py install
