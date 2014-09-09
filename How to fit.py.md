@@ -2,10 +2,10 @@
 
 Before running fit.py make sure you have all the proper modules installed!  Fit uses iMinuit, scipy, and numpy.  See the Server Configuration wiki page for more info.
 
-## Physical Model:
+## Physical Model
 `./fit.py --replay filename.dat --show-plots --physical`
 
-## Template:
+## Quick Fit
 `./fit.py --replay filename.dat --show-plots --load-template template.dat`
 
 ### Creating Template from File:
