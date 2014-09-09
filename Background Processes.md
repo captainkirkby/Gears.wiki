@@ -23,9 +23,6 @@ stop on runlevel [016]
 # Automatically restart process if crashed
 respawn
 
-# Essentially lets upstart know the process will detach itself to the background
-expect fork
-
 # Run before process
 pre-start script
     [ -d /var/run/ticktockserver ] || mkdir -p /var/run/ticktockserver
@@ -58,9 +55,6 @@ stop on runlevel [016]
 
 # Automatically restart process if crashed
 respawn
-
-# Essentially lets upstart know the process will detach itself to the background
-expect fork
 
 # Run before process
 pre-start script
