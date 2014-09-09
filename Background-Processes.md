@@ -34,7 +34,7 @@ end script
 # Start the process
 script
     chdir /home/dylan/Gears/node/
-    node server.js --service
+    node server.js --service --debug
 end script
 ```
 
@@ -70,6 +70,6 @@ end script
 # Start the process
 script
     chdir /home/dylan/Gears/node/
-    node logger.js --service
+    node logger.js --service --debug
 end script
 ```
