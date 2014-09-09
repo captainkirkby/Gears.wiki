@@ -2,17 +2,17 @@
 
 Before running fit.py make sure you have all the proper modules installed!  Fit uses iMinuit, scipy, and numpy.  See the Server Configuration wiki page for more info.
 
-### Using Physical Model:
+## Physical Model:
 `./fit.py --replay filename.dat --show-plots --physical`
 
-### Using Template:
+## Template:
 `./fit.py --replay filename.dat --show-plots --load-template template.dat`
 
-### Creating Template:
+### Creating Template from File:
 `./fit.py --replay filename.dat --save-template template.dat`
 
-### From Database:
-`./fit.py --from-db`
+### Creating Template from Database:
+`./fit.py --from-db --save-template template.dat`
 
 which is short for
 
