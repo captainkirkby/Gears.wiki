@@ -6,9 +6,11 @@ _August 28, 2014_
 * Start logger and server automatically on server boot (testing)
 * Automated procedure for software and firmware updates
 * Protected remote access to server command line (VPN?)
+* Automatic thinning of IR waveforms stored in db after some elapsed time, to conserve disk space
 
 ## Hardware
-* Fabricate the new wider fingers (shipped)
+* Install and test the new wider fingers (received 9-Sep-14)
+* Build air current shield surrounding pendulum
 * Design and fabricate positionable and insulated sensor block
 * Address custom circuit issues [listed here](https://github.com/dkirkby/ticktock/wiki/Punchlist)
 * Update PCB design and order new PCBs and components
