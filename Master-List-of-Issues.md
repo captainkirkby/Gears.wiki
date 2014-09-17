@@ -1,5 +1,5 @@
 # Master List of Issues
-_August 28, 2014_
+_September 17, 2014_
 
 ## Infrastructure
 * Domain name for internet access to server
@@ -30,14 +30,15 @@ _August 28, 2014_
 
     ### Web Server
     * Zoom, Pan through data
+    * Implement start keyword
     * Include analysis tools alongside data browsing
     * Fix --no-serial hanging problem (fixed?)
-    * Retemplate data automatically during runs when needed
+    * Retemplate data automatically during runs when needed (closed in [#18](../issues/18))
 
 ## Analysis
 * Document self heating
 * Document amplitude lock-in
-* Make retemplating more flexible
+* Make retemplating more flexible (closed in [#16](../issues/16))
 * Integrate linear regression with web server
 * Fit for acceleration and effective length
 * Compare observed environmental variations with physical model predictions
