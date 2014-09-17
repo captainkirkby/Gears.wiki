@@ -2,7 +2,7 @@
 _September 17, 2014_
 
 ## Infrastructure
-* Domain name for internet access to server (testing with local tunnel.me)
+* Domain name for internet access to server (testing with localtunnel.me)
 * Start logger and server automatically on server boot (testing)
 * Automated procedure for software and firmware updates
 * Protected remote access to server command line (testing with UCI server)
