@@ -202,4 +202,4 @@ Follow instructions [here](wiki/Background-Processes) to daemonize server and lo
 
 ## Connect to fixed IP server for internet access
 
-Follow instructions [here](https://github.com/dkirkby/athomehub/wiki/ConfigureServer#tunnel-configuration) to connect an always-alive Reverse SSH tunnel to the UCI server.
+Using instructions [here](https://github.com/dkirkby/athomehub/wiki/ConfigureServer#tunnel-configuration), connect an always-alive Reverse SSH tunnel to the UCI server.  Use upstart to handle starting and stopping.  See our [documentation]() for details
