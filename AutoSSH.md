@@ -28,5 +28,6 @@ script
 	autossh -M 0 -N -R 2022:localhost:22 -o "ServerAliveInterval 60" -o "ServerAliveCountMax 3" \
 	-o "StrictHostKeyChecking=no" -o "BatchMode=yes" -i /home/dylan/.ssh/id_rsa dylank@darkmatter.ps.uci.edu
 end script
-
 ```
+
+Use `sudo initctl start ticktockautossh`
