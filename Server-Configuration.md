@@ -196,17 +196,10 @@ Confirm the mongod service is running
 
 `sudo service mongod start`
 
-## Node Server
+## Daemonize node processes
 
-```
-cd node
-node server.js
-```
+Follow instructions [here](wiki/Background-Processes) to daemonize server and logger.
 
-_Note: need to run node right now as root because of usb port access restrictions.  Unfortunately this means any files created by node by default belong to root, which can be annoying._
+## Connect to fixed IP server for internet access
 
-The webpage should now be accessible on port 3000 of the server.
-
-## Accessing webpage
-
-Accessing over Wi-Fi is slow.  To connect via ethernet, connect the server a computer with internet sharing enabled and reboot the system.
+Follow instructions [here](https://github.com/dkirkby/athomehub/wiki/ConfigureServer#tunnel-configuration) to connect an always-alive Reverse SSH tunnel to the UCI server.
