@@ -2,10 +2,10 @@
 _September 17, 2014_
 
 ## Infrastructure
-* Domain name for internet access to server
+* Domain name for internet access to server (testing with local tunnel.me)
 * Start logger and server automatically on server boot (testing)
 * Automated procedure for software and firmware updates
-* Protected remote access to server command line (VPN?)
+* Protected remote access to server command line (testing with UCI server)
 * Automatic thinning of IR waveforms stored in db after some elapsed time, to conserve disk space
 
 ## Hardware
