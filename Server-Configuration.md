@@ -198,7 +198,7 @@ Confirm the mongod service is running
 
 ## Daemonize node processes
 
-Follow instructions [here](wiki/Background-Processes) to daemonize server and logger.
+Follow instructions [here](https://github.com/captainkirkby/Gears/wiki/Background-Processes) to daemonize server and logger.
 
 ## Connect to fixed IP server for internet access
 
