@@ -44,6 +44,7 @@ Bring the em1 interface up to enable the ethernet
 Add the following lines to /etc/network/interfaces
 
 ```auto em1```
+
 ```iface em1 inet dhcp```
 
 ## Install Wireless Client
