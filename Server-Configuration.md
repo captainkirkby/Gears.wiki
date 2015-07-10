@@ -47,8 +47,8 @@ Add the following lines to /etc/network/interfaces
 
 ```iface em1 inet dhcp```
 
-Reboot
-```sudo reboot```
+Reboot with:
+`sudo reboot`
 
 ## Install Wireless Client
 
