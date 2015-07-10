@@ -164,7 +164,7 @@ sudo rm -rf iminuit-1.1.1
 # pymongo
 git clone git://github.com/mongodb/mongo-python-driver.git pymongo
 cd pymongo/
-python setup.py install
+sudo python setup.py install
 cd ..
 sudo rm -r pymongo/
 chmod g-wx,o-wx ~/.python-eggs
