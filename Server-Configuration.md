@@ -170,6 +170,8 @@ sudo rm -r pymongo/
 chmod g-wx,o-wx ~/.python-eggs
 ```
 
+Note: the .python-eggs folder will not be there until you import pymongo the first time
+
 # Use TickTock tools
 
 Run this command so we don't need sudo to access files in /dev
