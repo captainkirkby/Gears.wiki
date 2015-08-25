@@ -11,6 +11,8 @@ Which is a makefile alias for the command
 avrdude -c usbtiny -P usb -p atmega644 -U lfuse:w:0xe0:m -U hfuse:w:0xd0:m -U efuse:w:0xfc:m
 ```
 
+Note: make sure the PROGRAMMER variable is set to usbtiny in line 31 of the Makefile
+
 ###2. Give board a 32 bit serial number in eeprom with usbtiny programmer
 (0xDEADBEEF is example serial number)
 ```
@@ -45,3 +47,5 @@ make clean
 make
 make flash
 ```
+
+Note: Remember to reset the PROGRAMMER variable to bootloader
