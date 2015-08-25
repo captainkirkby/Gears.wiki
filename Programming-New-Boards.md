@@ -34,7 +34,7 @@ make
 make flash
 ```
 
-This may take some time...
+This may take some time... (took me ~2.5m)
 After this has complete we are done with the usbtiny programmer and we can connect directly via USB and open a serial connection!
 
 ###4. Burn the main program on (or a test program)
