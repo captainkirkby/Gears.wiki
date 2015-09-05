@@ -91,3 +91,7 @@ t3 =  struct.unpack('>I', "00000032".decode('hex'))[0]
 ```
 
 Humidity and Pressure are read out similarly following compensation equations of their own.  These are detailed in the [datasheet](http://ae-bst.resource.bosch.com/media/products/dokumente/bme280/BST-BME280_DS001-10.pdf) and implemented in the example [driver](https://github.com/BoschSensortec/BME280_driver)
+
+
+Here is the pressure graph for going upstairs at 1X oversampling and downstairs at 16X oversampling
+![screenshot](https://cloud.githubusercontent.com/assets/3489773/9701764/6d816ffe-53ef-11e5-82f5-c5ec6330c0fe.png)
