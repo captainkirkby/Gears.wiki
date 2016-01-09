@@ -1,5 +1,8 @@
 Use upstart to configure autossh to run on startup.  Put this file in /etc/init/ and name it `ticktockautossh.conf`.
 
+### Important Tip!
+AutoSSH sometimes loses sync and hangs when you try and use the connection.  To re-establish connection, `kill` the ssh process from the remote server and wait for a minute or so.
+
 Note that there are several things being hardcoded into this script, so when it is ported, this will most likely break.
 
 ###ticktockautossh.conf
