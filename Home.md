@@ -20,6 +20,7 @@ Welcome to the Gears wiki!
 * Possible [noise](wiki/Noise-in-ADC-readings) sources
 * GPS [measurement results](wiki/GPS-Measurements)
 * Sample data [analysis](wiki/Sample-Data)
+* Example [web plots](wiki/Example-Web-Plots)
 
 ###Useful MCU links:
 
