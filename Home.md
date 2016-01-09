@@ -11,6 +11,7 @@ Welcome to the Gears wiki!
 
 * [Git Workflow](wiki/GIT-Workflow) we are using
 * All the [issues](wiki/Master-List-of-Issues) we know about
+* [Tuning the system](wiki/Adjusting-Timer-to-a-new-Pendulum) to an individual pendulum's parameters.
 
 ###Results:
 
