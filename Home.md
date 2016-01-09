@@ -3,6 +3,7 @@ Welcome to the Gears wiki!
 ###Documentation:
 
 * Step-by-step server [configuration instructions](wiki/Server-Configuration)
+* [Fiducial Design](wiki/Fiducial-Measurements)
 * How to use [fit.py](wiki/How-to-fit.py)
 * How to [set up timer server to be robustly accessible from the internet](wiki/AutoSSH)
 * How to [connect to remote timer server](wiki/Remote-HTTP-Connection)
