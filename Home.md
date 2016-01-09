@@ -7,6 +7,7 @@ Welcome to the Gears wiki!
 * How to use [fit.py](wiki/How-to-fit.py)
 * How to [set up timer server to be robustly accessible from the internet](wiki/AutoSSH)
 * How to [connect to remote timer server](wiki/Remote-HTTP-Connection)
+* How to [program a freshly stuffed board](wiki/Programming-New-Boards)
 * How to [talk to the BME280](wiki/BME280-Interfacing)
 * How we got [off the ground](wiki/HOWTO)
 
