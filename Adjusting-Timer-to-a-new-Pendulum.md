@@ -5,3 +5,5 @@ The microcontroller needs to have enough time and memory to capture an entire sw
  2. **ADC Speed**. Increasing this increases the time required to record since each ADC conversion takes more time, but it doesn't change the transmit time.  As of now this is set to .0001664s per ADC Tick.  Adjust this by updating `FreeRunningADC.h line 89` which sets the ADC prescaler and `fit.py line 37`.  The relationship is Time `Per ADC Tick = prescaler * CLOCKS_PER_CONVERSION / F_CPU` where prescaler is user settable, `CLOCKS_PER_CONVERSION = 13`, and `F_CPU = 10MHz`.  The prescaler also needs to be set in `logger.js line 47`.
 
  3. Sort of **USB Baud Rate**.  This is already quite high, but if a little extra time is needed, we can speed up the USB transmission to shave off milliseconds.
+
+Note: Remember to reflash the microcontroller after you do this!!
