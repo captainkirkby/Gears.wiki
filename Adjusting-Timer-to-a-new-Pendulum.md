@@ -6,4 +6,5 @@ The microcontroller needs to have enough time and memory to capture an entire sw
 
  3. Sort of **USB Baud Rate**.  This is already quite high, but if a little extra time is needed, we can speed up the USB transmission to shave off milliseconds.
 
-Note: Remember to reflash the microcontroller after you do this!!
+
+**Note: Remember to reflash the microcontroller after you do this!!**
